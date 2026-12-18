@@ -207,7 +207,7 @@ function sendSecurityHeaders(res, extra = {}) {
   res.writeHead(extra.status || 200, {
     "Content-Type": extra.contentType || "text/html; charset=utf-8",
     "Content-Security-Policy":
-      "default-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+      "default-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors *",
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "no-referrer",
     ...extra.headers,
@@ -329,7 +329,7 @@ function renderHomePage(currentUrl = "") {
     </form>
     <nav class="quick" aria-label="Quick links">
       <a href="/browse?url=https%3A%2F%2Fexample.com" target="viewer">Example</a>
-      <a href="/browse?url=https%3A%2F%2Finfo.cern.ch" target="viewer">First Website</a>
+      <a href="/browse?url=http%3A%2F%2Finfo.cern.ch" target="viewer">First Website</a>
       <a href="/browse?url=https%3A%2F%2Fnews.ycombinator.com" target="viewer">HN</a>
     </nav>
   </header>
