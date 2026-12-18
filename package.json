@@ -1,0 +1,12 @@
+{
+  "name": "pure-html-web-viewer",
+  "version": "1.0.0",
+  "description": "Zero-JavaScript server-side HTML web viewer deployable on Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
