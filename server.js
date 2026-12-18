@@ -207,7 +207,7 @@ function sendSecurityHeaders(res, extra = {}) {
   res.writeHead(extra.status || 200, {
     "Content-Type": extra.contentType || "text/html; charset=utf-8",
     "Content-Security-Policy":
-      "default-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors *",
+      "default-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'",
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "no-referrer",
     ...extra.headers,
